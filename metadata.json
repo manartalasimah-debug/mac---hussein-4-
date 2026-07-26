@@ -1,0 +1,6 @@
+{
+  "name": "نظام HUSSEIN - منارة العاصمة للحضور والرواتب",
+  "description": "نظام مستمر ومستقل لإدارة الحضور والغياب والرواتب والمصاريف لشركة منارة العاصمة للمقاولات العامة المحدودة - إشراف المهندس حسين علاء (HUSSEIN).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

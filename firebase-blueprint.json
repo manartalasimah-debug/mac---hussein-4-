@@ -1,0 +1,16 @@
+{
+  "entities": {
+    "appState": {
+      "title": "Application State",
+      "description": "Central real-time synchronized cloud state for settings, employees, periods, users, expenses",
+      "properties": {
+        "settings": { "type": "object" },
+        "employees": { "type": "array" },
+        "periods": { "type": "array" },
+        "users": { "type": "array" },
+        "expenses": { "type": "array" }
+      },
+      "required": []
+    }
+  }
+}
